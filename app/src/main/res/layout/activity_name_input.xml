@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#FFF4E6"
+    android:padding="40dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvPrompt"
+        android:text="Enter your full name"
+        android:textSize="24sp"
+        android:textColor="#FF7043"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/etFullName"
+        android:background="@drawable/rounded_edittext"
+        android:hint="Full Name"
+        android:inputType="textPersonName"
+        android:layout_marginTop="24dp"
+        android:padding="12dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <ProgressBar
+        android:id="@+id/progressBar"
+        style="?android:attr/progressBarStyle"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginTop="20dp"
+        android:visibility="gone" />
+
+    <Button
+        android:id="@+id/btnProceed"
+        android:text="Proceed"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#FF7043"
+        android:layout_marginTop="36dp"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content" />
+</LinearLayout>

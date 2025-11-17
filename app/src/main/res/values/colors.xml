@@ -1,0 +1,13 @@
+<resources>
+    <color name="colorPrimary">#212A36</color> <!-- Deep blue-gray -->
+    <color name="colorPrimaryDark">#181E25</color>
+    <color name="colorAccent">#27B6F6</color> <!-- Modern teal/cyan -->
+    <color name="colorBackground">#1E2836</color>
+    <color name="colorSurface">#282F38</color>
+    <color name="colorCardBg">#232A34</color>
+    <color name="colorDivider">#313841</color>
+    <color name="colorTextPrimary">#FFFFFF</color>
+    <color name="colorTextSecondary">#8B9AA8</color>
+    <color name="colorSuccess">#22c55e</color>
+    <color name="colorError">#ef4444</color>
+</resources>

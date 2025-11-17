@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/gridLayoutSubjects"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#FFF8DC"
+    android:columnCount="2"
+    android:rowCount="5"
+    android:alignmentMode="alignMargins"
+    android:useDefaultMargins="true">
+
+    <!-- Row 1 -->
+    <Button
+        android:id="@+id/btnMath"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Math"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnScience"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Science"
+        android:padding="12dp"/>
+
+    <!-- Row 2 -->
+    <Button
+        android:id="@+id/btnKiswahili"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Kiswahili"
+        android:padding="12dp"/>
+
+    <Button
+        android:id="@+id/btnGames"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Games"
+        android:padding="12dp"/>
+
+    <!-- Row 3 -->
+    <Button
+        android:id="@+id/btnReligiousEd"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Religious Education"
+        android:padding="12dp"
+        android:textSize="12sp"/>
+
+    <Button
+        android:id="@+id/btnAgriculture"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Agriculture"
+        android:padding="12dp"/>
+
+    <!-- Row 4 -->
+    <Button
+        android:id="@+id/btnIT"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Information Technology"
+        android:padding="12dp"
+        android:textSize="11sp"/>
+
+    <Button
+        android:id="@+id/btnCreativeArts"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_columnWeight="1"
+        android:text="Creative Arts"
+        android:padding="12dp"/>
+
+    <!-- Confirm Button -->
+    <Button
+        android:id="@+id/btnConfirm"
+        android:text="Confirm Selections"
+        android:backgroundTint="#FF6F00"
+        android:textColor="#FFFFFF"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_row="4"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:layout_marginTop="16dp"
+        android:padding="14dp"/>
+
+</GridLayout>
